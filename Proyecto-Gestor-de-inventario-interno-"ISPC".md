@@ -54,8 +54,7 @@ Facilitar la administración de recursos y materiales dentro de una organizació
 
 - Frecuencia de pedidos de reposición.
 
-## 👥 Equipo Responsable
-Equipo: teamYear2
+## 👥 Equipo Responsable teamYear2 📦
 
 Integrantes:
 
