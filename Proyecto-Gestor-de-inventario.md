@@ -1,0 +1,80 @@
+Welcome to the teamYear2 wiki!
+
+
+📦 Gestor de Inventario Interno
+📝 Nombre del Proyecto
+Gestor de Inventario Interno - teamYear2
+
+💡 Tipo de Proyecto
+Proyecto integrador de desarrollo de software con enfoque en gestión de recursos organizacionales.
+
+🎓 Espacio Curricular o Espacios Participantes en el módulo
+
+Desarrollo de Software
+Arquitectura de Software
+Programación II
+Práctica Profesionalizante
+
+🌐 Ejes temáticos / Red de Conceptos
+Gestión de inventario
+
+Visualización de datos
+
+Optimización de procesos
+
+Registro y seguimiento
+
+Roles y trabajo colaborativo
+
+❗ Problemáticas / Necesidades
+Falta de control sobre el stock disponible.
+
+Dificultad para visualizar qué productos se usan con mayor frecuencia.
+
+Desorganización en la reposición de materiales.
+
+Ausencia de un sistema centralizado y digitalizado.
+
+🧠 Fundamentación
+La correcta administración del inventario es fundamental para el funcionamiento eficiente de cualquier organización. La carencia de herramientas digitales genera pérdidas de tiempo, errores humanos y falta de control. Este proyecto busca resolver esa necesidad mediante una aplicación que simplifique la gestión de materiales y brinde información útil para la toma de decisiones.
+
+🎯 Objetivo General
+Facilitar la administración de recursos y materiales dentro de una organización, permitiendo el control eficiente del inventario.
+
+🎯 Objetivos Específicos
+Desarrollar una plataforma accesible para gestionar el stock de productos.
+
+Implementar alertas sobre niveles bajos de inventario.
+
+Generar reportes de productos más utilizados.
+
+Automatizar el seguimiento de reposiciones y consumos.
+
+📊 Métricas
+El sistema permitirá medir y analizar:
+
+Niveles de stock bajo.
+
+Productos más utilizados.
+
+Frecuencia de pedidos de reposición.
+
+👥 Equipo Responsable
+Equipo: teamYear2
+
+Integrantes:
+
+Areosa Ignacio Gastón – Scrum Master – [Mi GitHub](https://github.com/SrLachy)
+
+Caucino Carolina – Programmer – [Mi GitHub](https://github.com/ccauci)
+
+Argandoña Nahuel – Programmer – [Mi GitHub](https://github.com/Aubar48)
+
+Romero Eduardo Emilio – Programmer – [Mi GitHub](https://github.com/EmilioRome)
+
+Dagatti Christian Edgardo – Programmer – [Mi GitHub](https://github.com/CHRISTIANDAGATTI)
+
+Delosanto Adriel – Programmer – [Mi GitHub](https://github.com/adriel1364)
+
+🚧 Estado del Proyecto
+En desarrollo.
