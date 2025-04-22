@@ -1,8 +1,6 @@
 Welcome to the teamYear2 wiki!
 
-
-#📦 Gestor de Inventario Interno
-## 📝 Nombre del Proyecto
+# 📝 Nombre del Proyecto 📦
 Gestor de Inventario Interno - teamYear2
 
 ## 💡 Tipo de Proyecto
