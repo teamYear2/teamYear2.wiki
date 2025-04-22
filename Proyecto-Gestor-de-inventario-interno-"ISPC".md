@@ -1,8 +1,6 @@
 Welcome to the teamYear2 wiki!
 
-# 📝 Nombre del Proyecto 📦
-Gestor de Inventario Interno - teamYear2
-
+# 📝 Gestor de Inventario Interno - teamYear2 📦
 💡 Tipo de Proyecto integrador de desarrollo de software con enfoque en gestión de recursos organizacionales.
 
 ## 🎓 Espacio Curricular o Espacios Participantes en el módulo
