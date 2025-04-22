@@ -8,10 +8,10 @@ Proyecto integrador de desarrollo de software con enfoque en gestión de recurso
 
 ## 🎓 Espacio Curricular o Espacios Participantes en el módulo
 
-Desarrollo de Software
-Arquitectura de Software
-Programación II
-Práctica Profesionalizante
+- Desarrollo de Software
+- Arquitectura de Software
+- Programación II
+- Práctica Profesionalizante
 
 ## 🌐 Ejes temáticos / Red de Conceptos
 Gestión de inventario
