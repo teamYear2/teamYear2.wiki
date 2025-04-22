@@ -71,5 +71,18 @@ Integrantes:
 
 - Delosanto Adriel – Programmer – [Mi GitHub](https://github.com/adriel1364)
 
+## 🛠️ Primera Etapa del Desarrollo
+Durante esta primera fase del proyecto, se trabajará en el maquetado inicial del sistema, el cual estará ubicado dentro de la carpeta mock. Esta carpeta incluirá la estructura base del sitio con los siguientes elementos:
+
+- Assets/: Contendrá imágenes, íconos y recursos multimedia.
+
+- Js/: Archivos JavaScript que manejarán funcionalidades básicas e interacciones.
+
+- Css/: Hojas de estilo para el diseño visual de la interfaz.
+
+- Html/: Archivos que representarán la estructura de las páginas del sistema.
+
+Esta etapa se enfocará en diseñar una interfaz amigable y funcional, que sirva como base para futuras integraciones de lógica y conexión con bases de datos.
+
 ## 🚧 Estado del Proyecto
 En desarrollo.
