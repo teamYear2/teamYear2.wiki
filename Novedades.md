@@ -1,1 +1,0 @@
-Novedades del equipo.

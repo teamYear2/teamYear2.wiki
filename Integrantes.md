@@ -1,0 +1,14 @@
+## 👥 Equipo Responsable teamYear2 📦
+Integrantes:
+
+- Areosa Ignacio Gastón – Scrum Master – [Mi GitHub](https://github.com/SrLachy)
+
+- Caucino Carolina – Programmer – [Mi GitHub](https://github.com/ccauci)
+
+- Argandoña Nahuel – Programmer – [Mi GitHub](https://github.com/Aubar48)
+
+- Romero Eduardo Emilio – Programmer – [Mi GitHub](https://github.com/EmilioRome)
+
+- Dagatti Christian Edgardo – Programmer – [Mi GitHub](https://github.com/CHRISTIANDAGATTI)
+
+- Delosanto Adriel – Programmer – [Mi GitHub](https://github.com/adriel1364)
