@@ -1,0 +1,1 @@
+Link del documento técnico: https://docs.google.com/document/d/1lQD6BlwwE4pqLpEnfpAciaHr2w-5xu9Ez2uF0KTPNN4/edit?tab=t.0
