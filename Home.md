@@ -33,18 +33,6 @@ Welcome to the teamYear2 wiki!
 ## 🧠 Fundamentación
 La correcta administración del inventario es fundamental para el funcionamiento eficiente de cualquier organización. La carencia de herramientas digitales genera pérdidas de tiempo, errores humanos y falta de control. Este proyecto busca resolver esa necesidad mediante una aplicación que simplifique la gestión de materiales y brinde información útil para la toma de decisiones.
 
-## 🎯 Objetivo General
-Facilitar la administración de recursos y materiales dentro de una organización, permitiendo el control eficiente del inventario.
-
-## 🎯 Objetivos Específicos
-- Desarrollar una plataforma accesible para gestionar el stock de productos.
-
-- Implementar alertas sobre niveles bajos de inventario.
-
-- Generar reportes de productos más utilizados.
-
-- Automatizar el seguimiento de reposiciones y consumos.
-
 ## 📊 Métricas
 - El sistema permitirá medir y analizar:
 
