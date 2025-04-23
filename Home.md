@@ -54,22 +54,6 @@ Facilitar la administración de recursos y materiales dentro de una organizació
 
 - Frecuencia de pedidos de reposición.
 
-## 👥 Equipo Responsable teamYear2 📦
-
-Integrantes:
-
-- Areosa Ignacio Gastón – Scrum Master – [Mi GitHub](https://github.com/SrLachy)
-
-- Caucino Carolina – Programmer – [Mi GitHub](https://github.com/ccauci)
-
-- Argandoña Nahuel – Programmer – [Mi GitHub](https://github.com/Aubar48)
-
-- Romero Eduardo Emilio – Programmer – [Mi GitHub](https://github.com/EmilioRome)
-
-- Dagatti Christian Edgardo – Programmer – [Mi GitHub](https://github.com/CHRISTIANDAGATTI)
-
-- Delosanto Adriel – Programmer – [Mi GitHub](https://github.com/adriel1364)
-
 ## 🛠️ Primera Etapa del Desarrollo
 Durante esta primera fase del proyecto, se trabajará en el maquetado inicial del sistema, el cual estará ubicado dentro de la carpeta mock. Esta carpeta incluirá la estructura base del sitio con los siguientes elementos:
 
