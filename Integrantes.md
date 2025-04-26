@@ -7,7 +7,7 @@ Integrantes:
 
 - Argandoña Nahuel – Programmer – [Mi GitHub](https://github.com/Aubar48)
 
-- Romero Eduardo Emilio – Programmer – [Mi GitHub](https://github.com/EmilioRome)
+- Romero Eduardo Emilio – Programmer – [Mi GitHub](https://github.com/EmilioRome) - GitUser: EmilioR
 
 - Dagatti Christian Edgardo – Programmer – [Mi GitHub](https://github.com/CHRISTIANDAGATTI)
 
