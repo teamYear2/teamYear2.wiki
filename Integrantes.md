@@ -5,7 +5,7 @@ Integrantes:
 
 - Caucino Carolina – Programmer – [Mi GitHub](https://github.com/ccauci)
 
-- Argandoña Nahuel – Programmer – [Mi GitHub](https://github.com/Aubar48)
+- Argandoña Nahuel – Programmer – [Mi GitHub](https://github.com/Aubar48) - GitUser: Nahuel
 
 - Romero Eduardo Emilio – Programmer – [Mi GitHub](https://github.com/EmilioRome) - GitUser: EmilioR
 
