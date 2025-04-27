@@ -3,7 +3,7 @@ Integrantes:
 
 - Areosa Ignacio Gastón – Scrum Master – [Mi GitHub](https://github.com/SrLachy)
 
-- Caucino Carolina – Programmer – [Mi GitHub](https://github.com/ccauci)
+- Caucino Carolina – Programmer – [Mi GitHub](https://github.com/ccauci) GitUser: ccauci
 
 - Argandoña Nahuel – Programmer – [Mi GitHub](https://github.com/Aubar48) - GitUser: Nahuel
 
