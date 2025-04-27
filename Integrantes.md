@@ -1,7 +1,7 @@
 ## 👥 Equipo Responsable teamYear2 📦
 Integrantes:
 
-- Areosa Ignacio Gastón – Scrum Master – [Mi GitHub](https://github.com/SrLachy)
+- Areosa Ignacio Gastón – Scrum Master – [Mi GitHub](https://github.com/SrLachy) GitUser: SrLachy
 
 - Caucino Carolina – Programmer – [Mi GitHub](https://github.com/ccauci) - GitUser: ccauci
 
