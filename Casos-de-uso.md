@@ -1,0 +1,1 @@
+Link a los diagramas en Lucidchart: https://lucid.app/lucidchart/47e0e6d8-e65a-4a41-a68c-0145ef605546/edit?viewport_loc=-466%2C-544%2C2776%2C1367%2C0_0&invitationId=inv_06c747ed-58b9-46b0-8c8f-2e7fe434a192
