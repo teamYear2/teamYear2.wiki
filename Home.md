@@ -70,17 +70,4 @@ Esta etapa se enfocará en diseñar una interfaz amigable y funcional, que sirva
 ## 🚧 Estado del Proyecto
 En desarrollo.
 
-## 🌵Sistema de branching 
-
-📌 Objetivo: Establecer una estrategia colaborativa de trabajo con ramas para organizar el desarrollo de manera eficiente y evitar conflictos.
-
-- master: Rama principal de producción. Solo se actualiza mediante merge desde dev cuando hay una versión estable.
-
-- dev: Rama de integración y desarrollo. Cada integrante hace merge de sus ramas personales aquí.
-
-- [Christian]: Rama personal de desarrollo de cada miembro. Se trabaja de forma local y también se sube a GitHub.
-- [Carolina]: Rama personal de desarrollo de cada miembro. Se trabaja de forma local y también se sube a GitHub.
-- [Nahuel]: Rama personal de desarrollo de cada miembro. Se trabaja de forma local y también se sube a GitHub.
-- [Emilio]: Rama personal de desarrollo de cada miembro. Se trabaja de forma local y también se sube a GitHub.
-
 
