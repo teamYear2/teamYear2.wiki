@@ -15,7 +15,7 @@ Establecer una estrategia colaborativa de trabajo con ramas (branches) en GitHub
 
 ### 2. `dev` ⚙️
 * **Propósito:** Rama de integración y desarrollo. Aquí se consolidan todas las nuevas funcionalidades y correcciones del equipo.
-* **Actualización:** Cada integrante hace `merge` de sus ramas personales (`[NombreMiembro]`) aquí.
+* **Actualización:** Cada integrante hace `merge` de las ramas personales aquí.
 
 ---
 
@@ -35,21 +35,12 @@ Estas ramas son donde cada miembro del equipo trabaja de forma aislada en sus ta
 
 ---
 
-## 🤝 Flujo de Trabajo (Workflow Resumido)
+## 🤝 Flujo de Trabajo
 
-1.  **Iniciar un Nuevo Trabajo:** Crea tu rama personal (`[NombreMiembro]`) a partir de la rama `dev` (asegúrate de que `dev` esté actualizada: `git pull origin dev`).
-2.  **Desarrollo:** Realiza tus cambios y `commits` en tu rama personal. Sube tus cambios (`git push`) regularmente a tu rama en GitHub.
-3.  **Integración:** Cuando la funcionalidad está lista, crea un **Pull Request (PR) en GitHub** desde tu rama `[NombreMiembro]` hacia la rama `dev`.
-4.  **Revisión y `Merge`:** El PR será revisado por el equipo. Una vez aprobado, se fusiona (`merge`) a `dev`.
-5.  **Liberación:** Cuando `dev` contiene las funcionalidades necesarias y está estable, se realiza un `merge` final de `dev` a `master`.
-
----
-
-## ✅ Buenas Prácticas Esenciales
-
-* **Usar Pull Requests (PRs):** Obligatorio para todas las integraciones a `dev`.
-* **Revisión de Código:** Todos los PRs deben ser revisados y aprobados por al menos otro miembro del equipo.
-* **Commits Atómicos y Claros:** `Commits` pequeños, bien definidos y con mensajes descriptivos.
-* **Eliminar Ramas Limpias:** Una vez que una rama personal ha sido fusionada en `dev`, elimínala (`git branch -d [NombreMiembro]` y `git push origin --delete [NombreMiembro]`).
+1.  **Iniciar un Nuevo Trabajo:** Se crean ramas personales a partir de la rama `dev` (asegúrate de que `dev` esté actualizada: `git pull origin dev`).
+2.  **Desarrollo:** Se realizan cambios y `commits` en ramas personales. Se suben los cambios (`git push`) regularmente a ramas personales GitHub.
+3.  **Integración:** Cuando la funcionalidad está lista, se crea un **Pull Request (PR) en GitHub** desde ramas personales hacia la rama `dev`.
+4.  **Revisión y `Merge`:** El PR es revisado por el equipo. Una vez aprobado, se fusiona (`merge`) a `dev`.
+5.  **Liberación:** Cuando `dev` contiene las funcionalidades necesarias y está estable, se realiza un `merge` final de `dev` a `master` con la probación de todo el equipo.
 
 ---
