@@ -27,6 +27,7 @@ Estas ramas son donde cada miembro del equipo trabaja de forma aislada en sus ta
 * `[Carolina]` 👩‍💻
 * `[Nahuel]` 👨‍💻
 * `[Emilio]` 🧑‍💻
+* `[Gastón]` 🧑‍💻
 
 **Características:**
 * **Propósito:** Desarrollo individual de funcionalidades o correcciones de errores.
