@@ -6,9 +6,9 @@ Se definieron y documentaron los siguientes aspectos:
 
 - Organización del equipo y distribución de roles.
 
-- Planificación de tareas mediante tableros colaborativos (por ejemplo, Trello/GitHub Projects).
+- Cada integrante aportó en las reuniones, en la redacción de los documentos y en el armado de la estructura de la wiki, repositorio, etc. 
 
-- Creación de documentos IEEE 830, historias de usuarios, canva.
+- Creación de documentos IEEE 830, historias de usuarios, tareas en el canva de GitHub.
 
 División por etapas del proyecto con objetivos claros para cada una.
 
