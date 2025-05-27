@@ -16,7 +16,9 @@ Elementos bajo pruebas:
 
 - Validación de HTML y CSS conforme a los estándares del W3C.
 
-#### 3. Casos de Prueba https://docs.google.com/spreadsheets/d/1BkqZDN6IqQ1mkz_1Dwjn1vCyySg9hLfvTq1kr9mENQc/edit?usp=sharing
+#### 3. Casos de Prueba: 
+- Sprint 1 https://docs.google.com/spreadsheets/d/1BkqZDN6IqQ1mkz_1Dwjn1vCyySg9hLfvTq1kr9mENQc/edit?usp=sharing
+- Sprint 2
 
 #### 4. Criterios de Éxito
 ✔️ Todas las pruebas deben ejecutarse sin errores visuales ni funcionales.
