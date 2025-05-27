@@ -1,7 +1,7 @@
 ## ✅ DONE – Evidencias Completadas del Sprint 1
 Durante el transcurso del Sprint 1, el equipo ha cumplido con las dos evidencias principales definidas para esta primera etapa del desarrollo del proyecto:
 
-####📌 Evidencia 1: Organización y Planificación
+#### 📌 Evidencia 1: Organización y Planificación
 Se definieron y documentaron los siguientes aspectos:
 
 - Organización del equipo y distribución de roles.
@@ -12,7 +12,7 @@ Se definieron y documentaron los siguientes aspectos:
 
 División por etapas del proyecto con objetivos claros para cada una.
 
-####📌 Evidencia 2: Diseño y Maquetado
+#### 📌 Evidencia 2: Diseño y Maquetado
 - Se trabajó en el diseño visual y estructural de la aplicación:
 
 - Creación de la carpeta mock/ como espacio de desarrollo inicial.
