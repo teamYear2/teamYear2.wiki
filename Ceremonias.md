@@ -27,7 +27,9 @@ En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actua
 
 **3 - Sprint Retrospective:**
 SPRINT 1:
+
 📅 Fecha: 17/05
+
 👥 Participantes: Ignacio, Nahuel, Emilio, Caro y Christian.
 
 🔗 Link a la retrospectiva: https://app.mural.co/t/nahuel5982/m/nahuel5982/1747695425376/06f61740709e24a6e9a17698504a71853ddc918d
