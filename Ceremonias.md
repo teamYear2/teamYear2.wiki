@@ -16,13 +16,13 @@ En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actua
 * Notas Adicionales: Creamos un registro de acuerdos, aclaraciones o temas a seguir durante el ciclo.
 
 
-**2** - Scrum Daily:**
+**2 - Scrum Daily:**
 Dia 1: 02/05/25 estuvimos presentes: Ignacio, Nahuel, Emilio, Carolina y Christian y el imprevisto fue coordinar el día y el horario.
 Dia 2: 06/05/25 estuvimos presentes: Ignacio, Nahuel, Emilio, Carolina y Christian y no hubo imprevistos.
 Dia 4: 14/05/25 estuvimos presentes: Ignacio, Nahuel, Emilio, Carolina y Christian y el imprevisto fue coordinar el día y el horario.
 Dia 10: 24/05/25 estuvimos presentes todos y no hubo imprevistos en la reunión.
 
-**3** - Sprint Retrospective:**
+**3 - Sprint Retrospective:**
 SPRINT 1:
 📅 Fecha: 17/05
 👥 Participantes: Ignacio, Nahuel, Emilio, Caro y Christian.
