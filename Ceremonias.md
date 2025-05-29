@@ -23,7 +23,7 @@ En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actua
 
 * Dia 3: 14/05/25 estuvimos presentes: Ignacio, Nahuel, Emilio, Carolina y Christian y el imprevisto fue coordinar el día y el horario.
 
-* Dia 4: 24/05/25 estuvimos presentes todos y no hubo imprevistos en la reunión.
+* Dia 4: 18/05/25 estuvimos presentes todos y no hubo imprevistos en la reunión.
 
 **3 - Sprint Retrospective:**
 SPRINT 1:
