@@ -10,5 +10,3 @@ Integrantes:
 - Romero Eduardo Emilio – Programmer – [Mi GitHub](https://github.com/EmilioRome) - GitUser: EmilioR
 
 - Dagatti Christian Edgardo – Programmer – [Mi GitHub](https://github.com/CHRISTIANDAGATTI) - GitUser: CHRISTIANDAGATTI
-
-- Delosanto Adriel – Programmer – [Mi GitHub](https://github.com/adriel1364)
