@@ -1,7 +1,8 @@
-## ✅ DONE – Evidencias Completadas del Sprint 1
-Durante el transcurso del Sprint 1, el equipo ha cumplido con las dos evidencias principales definidas para esta primera etapa del desarrollo del proyecto:
+## ✅ DONE
 
-#### 📌 Evidencia 1: Organización y Planificación
+El equipo TeamYear2 considero necesario cumplir con los siguiente requisitos para dar por terminada las tareas pactadas.
+
+#### 📌 Primero:
 Se definieron y documentaron los siguientes aspectos:
 
 - Organización del equipo y distribución de roles.
@@ -10,17 +11,19 @@ Se definieron y documentaron los siguientes aspectos:
 
 - Creación de documentos IEEE 830, historias de usuarios, tareas en el canva de GitHub.
 
-División por etapas del proyecto con objetivos claros para cada una.
+#### 📌 Segundo: 
+Se aplicaron los siguientes criterios de aceptación para dar por completadas las tareas:
 
-#### 📌 Evidencia 2: Diseño y Maquetado
-- Se trabajó en el diseño visual y estructural de la aplicación:
+✔️ Todas las pruebas deben ejecutarse sin errores visuales ni funcionales.
 
-- Creación de la carpeta mock/ como espacio de desarrollo inicial.
+✔️ El HTML y CSS deben pasar la validación W3C sin errores.
 
-Desarrollo de la estructura base del sistema con carpetas organizadas:
-Assets/, JS/, CSS/, HTML/.
+✔️ El diseño debe adaptarse correctamente (responsive) desde dispositivos pequeños como celulares 320px hasta resoluciones de pc de escritorio 1024px a 1920px.
 
-Maquetado de las principales interfaces del sistema, que son home, quienes somos, login, registro, dashboard, con su respectivo navbar y footer utilizando HTML, CSS y poco JavaScript.
+✔️ Código debe ser limpio y legible.
 
-Estas evidencias fueron completadas con éxito, lo cual marca el cierre del Sprint 1 y sienta las bases para avanzar hacia nuevas funcionalidades e integraciones en el próximo sprint 2.
+✔️ Cada tarea debe ser revisada por otro miembro del equipo.
 
+✔️ Cada página debe tener elementos visibles implementados con clases de Bootstrap (por ejemplo: botones, tarjetas, grillas o formularios), garantizando una apariencia coherente.
+
+✔️ Cada miembro es responsable y debe subir su portafolio en la carpeta Portfolios.
