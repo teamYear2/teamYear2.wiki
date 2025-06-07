@@ -56,7 +56,7 @@ En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actua
 
 **3 Retrospective:**
 
-🔗 Link a la retrospectiva: 
+🔗 Link a la retrospectiva: https://app.mural.co/t/nahuel5982/m/nahuel5982/1749259155473/d128d8b167c5bc8ed87556e6a8dfdbdf91ce0240?sender=uf6dac603d1e5791f7fa63278
 
 📅 Fecha: 06/06/2025
 
