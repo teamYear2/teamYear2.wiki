@@ -17,7 +17,7 @@ En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actua
 
 
 **2 Daily:**
-* Dia 1: 02/05/25 estuvimos presentes: Ignacio, Nahuel, Emilio, Carolina y Christian y el imprevisto fue coordinar el día y el horario.
+* Dia 1: 02/05/25 estuvimos presentes: Ignacio, Nahuel, Emilio, Carolina y Christian. Se presentaron dificultades en la organización de tareas.
 
 * Dia 2: 06/05/25 estuvimos presentes: Ignacio, Nahuel, Emilio, Carolina y Christian y no hubo imprevistos.
 
@@ -30,6 +30,35 @@ En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actua
 🔗 Link a la retrospectiva: https://app.mural.co/t/nahuel5982/m/nahuel5982/1747695425376/06f61740709e24a6e9a17698504a71853ddc918d
 
 📅 Fecha: 17/05
+
+👥 Participantes: Ignacio, Nahuel, Emilio, Caro y Christian.
+
+# SPRINT 2
+**1 Planning 2:**
+En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actual:
+
+* Sprint Goal: Agregar funcionalidad responsive y boostrap.
+
+* Se respetara los otros puntos planteados en el Sprint 1.
+
+**2 Daily:**
+* Dia 1: 19/05/25 estuvimos presentes: Nahuel y Christian y el imprevisto fue coordinar el día y el horario.
+
+* Dia 2: 21/05/25 estuvimos presentes todos. Se plantearon dudas sobre las correcciones a realizar sobre el Sprint 1.
+
+* Dia 3: 23/05/25 estuvimos presentes: Ignacio, Nahuel, Emilio, Carolina y Christian. Emilio y Carolina manifestaron problemas con las paginas responsive.
+
+* Dia 4: 26/05/25 estuvimos presentes todos y no hubo imprevistos en la reunión.
+
+* Dia 5: 30/05/25 estuvimos presentes: Nahuel, Emilio, Carolina y Christian. Ignacio no pudo participar por problemas personales.
+
+* Dia 6: 01/06/25 estuvimos presentes todos y no hubo imprevistos en la reunión.
+
+**3 Retrospective:**
+
+🔗 Link a la retrospectiva: 
+
+📅 Fecha: 06/06/2025
 
 👥 Participantes: Ignacio, Nahuel, Emilio, Caro y Christian.
 
