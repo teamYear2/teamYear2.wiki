@@ -71,6 +71,13 @@ En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actua
 
 * Nota: Aspiramos a completar la implementación de formularios reactivos.
 
+**1 Planning 3:**
+En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actual:
+
+* Sprint Goal: Implementar el uso de la tecnología Angular, componentes, Sistema de Routing integrado (navegación).
+
+* Nota: Aspiramos a completar la implementación de formularios reactivos.
+
 2 Daily:
 
     Dia 1: 16/08/25 estuvimos presentes: Emilio, Carolina y Christian. Se plantearon dudas sobre las correcciones a realizar sobre el Sprint 2.
