@@ -6,4 +6,4 @@ Novedades del equipo:
 (31/05/2025): Se agregó la carpeta "Portafolios" donde se encuentran los portafolios de todos los miembros del equipo.
 
 (13/08/2025): Se celebro una reunión con Coordinación y se pactaron normas de convivencia. También se logro el acuerdo que el compañero Nahuel Argandoña no participara de la gestión administrativa del proyecto, ya que esta cumpliendo tareas de una pasantía.
-La docente nos informo que debido a los inconvenientes....(completar después de la consulta).
+La docente nos informo que debido a los inconvenientes tendremos un plazo adicional para entregar los formularios reactivos.
