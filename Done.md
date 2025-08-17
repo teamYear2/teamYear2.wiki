@@ -2,6 +2,8 @@
 
 El equipo TeamYear2 considero necesario cumplir con los siguiente requisitos para dar por terminada las tareas pactadas.
 
+📌 Primera Etapa:
+
 ✔️ Todas las pruebas deben ejecutarse sin errores visuales ni funcionales.
 
 ✔️ El HTML y CSS deben pasar la validación W3C sin errores.
@@ -15,3 +17,11 @@ El equipo TeamYear2 considero necesario cumplir con los siguiente requisitos par
 ✔️ Cada página debe tener elementos visibles implementados con clases de Bootstrap (por ejemplo: botones, tarjetas, grillas o formularios), garantizando una apariencia coherente.
 
 ✔️ Cada miembro es responsable y debe subir su portafolio en la carpeta Portfolios.
+
+📌 Segunda Etapa:
+
+Ademas de los incisos anteriores se tomaran en cuenta los siguientes puntos:
+
+✔️ El código debe compilar correctamente.
+
+✔️ Se controlara que el sistema de rutas funcione correctamente.
