@@ -64,11 +64,12 @@ En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actua
 
 # SPRINT 3
 
-1 Planning 3: En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actual:
+**1 Planning 3:**
+En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actual:
 
-    Sprint Goal: Implementar el uso de la tecnología Angular, componentes, Sistema de Routing integrado (navegación).
+* Sprint Goal: Implementar el uso de la tecnología Angular, componentes, Sistema de Routing integrado (navegación).
 
-    Nota: Aspiramos a completar la implementación de formularios reactivos.
+* Nota: Aspiramos a completar la implementación de formularios reactivos.
 
 2 Daily:
 
