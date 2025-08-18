@@ -17,6 +17,12 @@ Establecer una estrategia colaborativa de trabajo con ramas (branches) en GitHub
 * **Propósito:** Rama de integración y desarrollo. Aquí se consolidan todas las nuevas funcionalidades y correcciones del equipo.
 * **Actualización:** Cada integrante hace `merge` de las ramas personales aquí.
 
+### 3. `release` ⚙️
+* **Propósito:** Rama intermedia entre dev y master. Se usa para estabilizar la versión que se va a desplegar, corregir errores críticos, preparar documentación y pruebas finales.
+* **Actualización:** Se crea a partir de dev cuando se quiere preparar una nueva versión estable.
+* **Fusión:** Cuando la versión está lista, se hace merge a master y opcionalmente a dev si se hicieron ajustes en release.
+* **Etiquetado:** cada release deberá tener un número de versión (v1.0.0, v1.1.0, etc.).
+
 ---
 
 ## 🧑‍💻 Ramas de Desarrollo Personales (Feature Branches)
