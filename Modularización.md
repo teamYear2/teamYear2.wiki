@@ -9,6 +9,8 @@ Diseñar una arquitectura modular, escalable y clara, basada en nuestras funcion
 
 1. ### Usuario
 
+Gestiona el registro, consulta, edición y eliminación de usuarios del sistema, incluyendo la asignación de roles (admin o normal).
+
 **Requerimientos funcionales:**
 
 a) Registro de usuarios
@@ -31,6 +33,8 @@ Se encargan del registro, autenticación, y gestión de usuarios según su tipo.
 
 2. ### Autenticación 
 
+Encargado del inicio de sesión, generación de tokens JWT y control de acceso según el rol del usuario.
+
 **Requerimientos funcionales:**
 
 a) Login con JWT o sesiones
@@ -43,6 +47,8 @@ Aunque no hay una clase Login o Token, la autenticación se basa en Usuario, y p
 
 
 3. ### Inventario
+
+Administra los productos disponibles, su stock, frecuencia de reposición y alerta cuando hay bajo inventario.
 
 **Requerimientos funcionales:**
 
@@ -68,6 +74,8 @@ Producto gestiona código, nombre, stock, precio.
 
 4. ### Categorías
 
+Permite crear, editar y eliminar categorías, así como asociarlas a productos para organizar el inventario.
+
 **Requerimientos funcionales:**
 
 a) Crear, editar y eliminar categorías
@@ -87,6 +95,8 @@ Métodos como ver_categoria() forman parte de este módulo.
 
 5. ### Reportes
 
+Genera reportes filtrables por fechas, categorías o productos, e incluye cálculos de métricas relevantes del inventario.
+
 **Requerimientos funcionales:**
 
 a) Filtrado por fecha, categoría, producto
@@ -100,6 +110,8 @@ c) Cálculo de métricas
 Los métodos de resumen, métricas y reportes se manejan aquí, aunque las clases estén en otros módulos.
 
 6. ### Operaciones
+
+Registra todas las entradas y salidas de productos, permite consultar el historial y calcular montos totales de operaciones.
 
 **Requerimientos funcionales:**
 
@@ -122,6 +134,8 @@ Métodos clave: calcularMontoTotal(), generarReporte().
 
 
 7. ### Database
+
+Administra la conexión a la base de datos, configuración de ORM y manejo de sesiones de datos para todo el sistema.
 
 **Requerimientos funcionales:**
 
