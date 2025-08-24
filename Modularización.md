@@ -1,8 +1,8 @@
-🎯 # Objetivo
+# Objetivo
 
 Diseñar una arquitectura modular, escalable y clara, basada en nuestras funcionalidades y el diagrama de clases.
 
-🧱 # Arquitectura modular propuesta
+# Arquitectura modular propuesta
 
 🔍 ## Detalle de cada módulo
 
