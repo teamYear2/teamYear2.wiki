@@ -9,6 +9,7 @@ Diseñar una arquitectura modular, escalable y clara, basada en nuestras funcion
 1. ### Usuario
 
 Requerimientos funcionales:
+
 a) Registro de usuarios
 
 b) Gestión de roles (admin, usuario normal)
@@ -17,8 +18,9 @@ c) Listado, eliminación de usuarios (solo admin)
 
 Clases del diagrama:
 
-Usuario
-Admin (hereda de Usuario)
+* Usuario
+
+* Admin (hereda de Usuario)
 
 Justificación:
 
@@ -51,8 +53,9 @@ d) Registro de frecuencia de reposición
 
 Clases del diagrama:
 
-Inventario
-Producto
+* Inventario
+
+* Producto
 
 Justificación:
 
@@ -68,7 +71,7 @@ b) Asociar productos a categorías
 
 Clases del diagrama:
 
-Categoría
+* Categoría
 
 Justificación:
 
@@ -101,7 +104,7 @@ d) Calcular monto total
 
 Clases del diagrama:
 
-HistorialOperaciones
+* HistorialOperaciones
 
 Justificación:
 
