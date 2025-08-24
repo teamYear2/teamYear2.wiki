@@ -10,7 +10,9 @@ Diseñar una arquitectura modular, escalable y clara, basada en nuestras funcion
 
 Requerimientos funcionales:
 a) Registro de usuarios
+
 b) Gestión de roles (admin, usuario normal)
+
 c) Listado, eliminación de usuarios (solo admin)
 
 Clases del diagrama:
@@ -28,6 +30,7 @@ Se encargan del registro, autenticación, y gestión de usuarios según su tipo.
 
 Requerimientos funcionales:
 a) Login con JWT o sesiones
+
 b) Middleware de permisos por rol
 
 Justificación:
@@ -39,8 +42,11 @@ Aunque no hay una clase Login o Token, la autenticación se basa en Usuario, y p
 
 Requerimientos funcionales:
 a) Gestión de productos (crear/editar/eliminar)
+
 b) Consulta del inventario y stock
+
 c) Alertas por bajo stock
+
 d) Registro de frecuencia de reposición
 
 Clases del diagrama:
@@ -57,6 +63,7 @@ Producto gestiona código, nombre, stock, precio.
 
 Requerimientos funcionales:
 a) Crear, editar y eliminar categorías
+
 b) Asociar productos a categorías
 
 Clases del diagrama:
@@ -72,7 +79,9 @@ Métodos como ver_categoria() forman parte de este módulo.
 
 Requerimientos funcionales:
 a) Filtrado por fecha, categoría, producto
+
 b) Generación de reportes
+
 c) Cálculo de métricas
 
 Justificación:
@@ -83,8 +92,11 @@ Los métodos de resumen, métricas y reportes se manejan aquí, aunque las clase
 
 Requerimientos funcionales:
 a) Basado en la clase HistorialOperaciones del diagrama
+
 b) Registro de movimientos (entradas/salidas)
+
 c) Consultar historial por producto
+
 d) Calcular monto total
 
 Clases del diagrama:
