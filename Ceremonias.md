@@ -78,11 +78,18 @@ En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actua
 
 * Dia 2: 17/08/25 estuvimos presentes: Emilio, Carolina y Christian. No hubo imprevistos en la reunión.
 
+* Dia 3: 18/08/25 estuvimos presentes: Emilio, Ignacio y Christian. No hubo imprevistos en la reunión.
+
+* Dia 4: 19/08/25 estuvimos presentes: Emilio, Carolina y Christian. Ignacio no pudo participar por problemas personales.
+
+* Dia 5: 22/08/25 estuvimos presentes: Todo el grupo estuvo presente. Se plantearon dudas respecto las tareas de Modelado y Arquitectura de Soft.
+
+* Dia 6: 24/08/25 estuvimos presentes: Emilio, Carolina y Christian. Christian consulta sobre alertas en los formularios.
 
 **3 Retrospective:**
 
 🔗 Link a la retrospectiva: 
 
-📅 Fecha: 0/0/2025
+📅 Fecha: 24/08/2025
 
 👥 Participantes: Ignacio, Emilio, Caro y Christian.
