@@ -8,7 +8,7 @@ https://lucid.app/lucidchart/8e1f0bf8-e689-4abd-a77a-cbdc972fb85d/edit?invitatio
 
 Diseñar una arquitectura modular, escalable y clara, basada en nuestras funcionalidades y el diagrama de clases.
 
-# 🧱 Arquitectura modular propuesta
+## 🧱 Arquitectura modular propuesta
 
 ## 🔍 Detalle de cada módulo
 
