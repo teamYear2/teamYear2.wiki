@@ -70,7 +70,9 @@ Esta etapa se enfocará en diseñar una interfaz amigable y responsiva, que sirv
 ## 🛠️ Segunda Etapa del Desarrollo
 En la segunda fase del proyecto, trabajaremos en la implementación de nuevas tecnologías que nos ayudaran a tener una pagina web dinámica:  
 
-- Angular: Framework frontend, nos ayudara a desarrollar una pagina SPA, con ayuda de componentes dinámicos. 
+- Angular: Framework frontend, nos ayudara a desarrollar una pagina SPA de componentes dinámicos. 
+
+- Typescript: Lenguaje de programación que nos permitirá crear una pagina interactiva.
 
 ## 🚧 Estado del Proyecto
 En desarrollo.
