@@ -24,4 +24,10 @@ Ademas de los incisos anteriores se tomaran en cuenta los siguientes puntos:
 
 ✔️ El código debe compilar correctamente.
 
-✔️ Se controlara que el sistema de rutas funcione correctamente.
+✔️ Se controlara que el sistema de rutas funcione correctamente. (Angular)
+
+✔️ Cada componente debe crearse en el directorio correspondiente.
+
+✔️ Los formularios reactivos deben presentar mensajes de error al validar los campos. 
+
+✔️ Verificar que los servicios funcionen correctamente con la API designada.
