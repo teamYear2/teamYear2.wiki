@@ -94,3 +94,27 @@ https://app.mural.co/t/teamyear7078/m/teamyear7078/1757120517908/e6c5a9855e2b1cc
 📅 Fecha: 24/08/2025
 
 👥 Participantes: Ignacio, Emilio, Caro y Christian.
+
+# SPRINT 4
+
+**1 Planning 4:**
+En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actual:
+
+* Sprint Goal: Implementación de Servicios que consumen APIs de prueba para los Get. Diseño de base de datos: MR y DER.
+
+
+**2 Daily:**
+
+* Dia 1: 05/09/25 estuvimos presentes: Emilio, Carolina, Ignacio y Christian. Se plantearon dudas sobre las correcciones a realizar sobre el Sprint 3.
+
+* Dia 2: 07/09/25 estuvimos presentes: Emilio y Christian. No hubo imprevistos en la reunión.
+
+* Dia 3: 09/09/25 estuvimos presentes: Emilio, Ignacio, Carolina y Christian. No hubo imprevistos en la reunión.
+
+**3 Retrospective:**
+
+🔗 Link a la retrospectiva: 
+
+📅 Fecha: 12/09/2025
+
+👥 Participantes: Ignacio, Emilio, Caro y Christian.
