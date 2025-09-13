@@ -111,6 +111,12 @@ En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actua
 
 * Dia 3: 09/09/25 estuvimos presentes: Emilio, Ignacio, Carolina y Christian. No hubo imprevistos en la reunión.
 
+* Dia 4: 10/09/25 estuvimos presentes: Emilio, Ignacio, Carolina y Christian. No hubo imprevistos en la reunión.
+
+* Dia 5: 11/09/25 estuvimos presentes: Christian, Emilio, Carolina y Ignacio. No hubo imprevistos en la reunión.
+
+* Dia 6: 12/09/25 estuvimos presentes: Carolina, Emilio, Ignacio y Christian. No hubo imprevistos en la reunión.
+
 **3 Retrospective:**
 
 🔗 Link a la retrospectiva: 
