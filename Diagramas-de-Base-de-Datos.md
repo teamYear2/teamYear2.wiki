@@ -2,4 +2,4 @@ Diagrama Relacional (lógico): https://lucid.app/lucidchart/2f28014c-7637-4c95-9
 
 Diagrama Relacional (físico): 
 
-Diagrama Entidad-Relación (conceptual): 
+Diagrama Entidad-Relación (conceptual): https://drive.google.com/file/d/1kGxVJ2KKaTUSbnM0PPCEbAtXO4bF2Oyo/view?usp=sharing 
