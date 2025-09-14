@@ -117,10 +117,12 @@ En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actua
 
 * Dia 6: 12/09/25 estuvimos presentes: Carolina, Emilio, Ignacio y Christian. No hubo imprevistos en la reunión.
 
-**3 Retrospective:**
+* Dia 7: 14/09/25 estuvimos presentes: Emilio y Christian. No hubo imprevistos en la reunión.
+
+**4 Retrospective:**
 
 🔗 Link a la retrospectiva: 
 
-📅 Fecha: 12/09/2025
+📅 Fecha: 14/09/2025
 
 👥 Participantes: Ignacio, Emilio, Caro y Christian.
