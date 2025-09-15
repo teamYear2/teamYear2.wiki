@@ -7,3 +7,5 @@ Novedades del equipo:
 
 (13/08/2025): Se celebro una reunión con Coordinación y se pactaron normas de convivencia. También se logro el acuerdo que el compañero Nahuel Argandoña no participara de la gestión administrativa del proyecto, ya que esta cumpliendo tareas de una pasantía.
 La docente nos informo que debido a los inconvenientes tendremos un plazo adicional para entregar los formularios reactivos.
+
+14/09/2025: Se menciona que en esta etapa "Sprint 4" se crean dos "tablas" en db.json una de Usuarios y otra de UsuariosRegistro a los fines de simular el Registro y el Acceso al Sistema. En el siguiente Sprint estas tablas se unificaran para trabajar en una única tabla en base de datos cuando se desarrolle backend.
