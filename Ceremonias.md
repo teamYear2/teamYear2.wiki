@@ -122,6 +122,7 @@ En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actua
 **4 Retrospective:**
 
 🔗 Link a la retrospectiva: 
+https://app.mural.co/t/teamyear7078/m/teamyear7078/1757120517908/e6c5a9855e2b1ccefa11c8150fe2a1ba340f6c58
 
 📅 Fecha: 14/09/2025
 
