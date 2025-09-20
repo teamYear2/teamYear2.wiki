@@ -23,14 +23,17 @@ Ejemplo: Los atributos nombre y descripción son propiedades fundamentales para 
 # 🎯 Acoplamiento
 
 **Acoplamiento entre Categoría y Producto**
+
 Es del tipo acoplamiento de datos, ya que una clase (en este caso, Producto) utiliza un objeto de otra clase (Categoría) como uno de sus atributos o, como en este caso, se relaciona con ella a través de una asociación.
 El diagrama muestra una asociación entre Categoría y Producto donde un producto pertenece a una única categoría, y una categoría puede tener muchos productos. El Producto no accede a la lógica interna de Categoría ni a sus métodos, solo conoce la existencia de la categoría para poder asociarse a ella. Esta dependencia se basa en el intercambio de datos (la relación), lo que lo convierte en un acoplamiento de datos, un tipo de acoplamiento débil y deseable.
 
 **Acoplamiento entre Inventario y Producto**
+
 El acoplamiento entre Inventario y Producto es un acoplamiento por Sello, ya que en este tipo de acoplamiento, un módulo le pasa a otro una estructura de datos completa, incluso si el segundo solo necesita una parte. En tu diagrama, Inventario "contiene" múltiples objetos Producto. Métodos como +obtenerDetallePorProducto() o +actualizarStock() en la clase Inventario operan sobre los objetos Producto completos, accediendo a sus atributos (id_producto, stock, precio, etc.).
 La relación de composición entre Inventario y Producto implica que la clase Inventario gestiona una colección de objetos Producto. Para realizar sus operaciones (como actualizar el stock o consultar detalles), Inventario debe interactuar con los objetos Producto como entidades completas. Esto significa que Inventario recibe o manipula la estructura de datos completa del Producto, incluso si en una operación específica solo necesita, por ejemplo, el stock.
 
 **Acoplamiento entre Inventario y Categoría**
+
 No existe relación entre Inventario y Categoría por ende, no existe acoplamiento. El Inventario no se comunica directamente con Categoría, sino que lo hace a través de la clase Producto.
 El diagrama muestra que Inventario tiene un método +consultar_por_categoria(). Esto implica que Inventario necesita información de Categoría para realizar su consulta. La comunicación debe pasar a través de los objetos Producto que están dentro del Inventario. 
 
@@ -40,15 +43,16 @@ El diagrama muestra que Inventario tiene un método +consultar_por_categoria(). 
 ## Reducir el acoplamiento con la implementación de metodología DTO
 
 ¿Qué es un DTO?
-Un DTO es un objeto simple, sin lógica de negocio, cuya única función es transportar datos entre diferentes capas o módulos de una aplicación. A diferencia de las entidades de dominio (como Producto o Usuario en tu diagrama), que contienen tanto datos como lógica, un DTO solo tiene atributos y métodos para acceder a ellos (getters y setters).
-Al usar DTOs, las clases de la capa de presentación o servicio ya no necesitan conocer la estructura interna completa de las entidades de dominio. En lugar de pasar un objeto Producto entero (con todos sus métodos y atributos), solo se pasa un ProductoDTO que contiene únicamente los datos relevantes para la operación. Esto evita el acoplamiento por sello (Acoplamiento por Sello (o de Estructura de Datos)), donde se pasa una estructura de datos completa aunque solo se necesite una parte.
+Un DTO es un objeto simple, sin lógica de negocio, cuya única función es transportar datos entre diferentes capas o módulos de una aplicación. En lugar de pasar un objeto Producto entero (con todos sus métodos y atributos), solo se pasa un ProductoDTO que contiene únicamente los datos relevantes para la operación. 
+
+Esto evita el acoplamiento por sello (o de Estructura de Datos), donde se pasa una estructura de datos completa aunque solo se necesite una parte.
 
 Comunicación limpia: Si un servicio necesita los datos de un producto para una operación específica (por ejemplo, solo el nombre y el precio), se podría crear un ProductoPrecioDTO que solo contenga esos dos campos. Esto hace que la comunicación sea más explícita y limita la dependencia de los módulos a solo los datos que realmente necesitan. Esto se alinea con el principio de Acoplamiento de Datos, el más deseable.
 
 Encapsulamiento de la base de datos: Si el esquema de tu base de datos cambia (por ejemplo, si añades un nuevo campo a la tabla de productos), solo necesitas actualizar la entidad de dominio. Si usas DTOs, no es necesario que las capas de presentación o servicio cambien, a menos que necesiten usar el nuevo dato. Esto desacopla el modelo de datos de la lógica de la aplicación.
 
 Ejemplo de Mejora
-Considera el método +obtenerDetallePorProducto() en la clase Inventario. En el diseño actual, probablemente devuelve un objeto de la clase Producto.
+Considerando que el método +obtenerDetallePorProducto() en la clase Inventario. En el diseño actual devuelve un objeto de la clase Producto.
 
 Propuesta de mejora con DTO:
 
