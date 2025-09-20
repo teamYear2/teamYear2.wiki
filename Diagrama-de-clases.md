@@ -58,12 +58,14 @@ Propuesta de mejora con DTO:
 
 Creación de un DTO: Se crea una nueva clase simple llamada ProductoDetalleDTO.
 
+```java
 class ProductoDetalleDTO {
     private String nombre;
     private String codigo;
     private double precio;
     // getters y setters
 }
+```
 
 # 🎯 Modularización
 
