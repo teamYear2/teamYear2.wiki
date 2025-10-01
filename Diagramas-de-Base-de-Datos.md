@@ -7,25 +7,25 @@ Diagrama Relacional (físico):
 -- 1. Tabla Categorías
 CREATE TABLE Categorias (
     idCategoria SERIAL PRIMARY KEY,
-    Nombre VARCHAR(100) NOT NULL,
-    Descripcion VARCHAR(255)
+    nombre VARCHAR(100) NOT NULL,
+    descripcion VARCHAR(255)
 );
 
 -- 2. Tabla Productos
 CREATE TABLE Productos (
     idProducto SERIAL PRIMARY KEY,
     idCategoria INT NOT NULL,
-    Codigo VARCHAR(100) UNIQUE NOT NULL,
-    Descripcion VARCHAR(255),
-    Nombre VARCHAR(100) NOT NULL,
+    codigo VARCHAR(100) UNIQUE NOT NULL,
+    descripcion VARCHAR(255),
+    nombre VARCHAR(100) NOT NULL,
     FOREIGN KEY (idCategoria) REFERENCES Categorias(idCategoria)
 );
 
 -- 3. Tabla Inventario
 CREATE TABLE Inventario (
     idInventario SERIAL PRIMARY KEY,
-    Descripcion VARCHAR(255),
-    fecha_creacion TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+    descripcion VARCHAR(255),
+    fechaCreacion TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
 CREATE TYPE tipo_operacion_enum AS ENUM ('entrada', 'salida');
@@ -36,7 +36,7 @@ CREATE TABLE DetalleOperaciones (
     idInventario INT NOT NULL,
     idProducto INT NOT NULL,
     cantidad INT NOT NULL CHECK (cantidad > 0),
-    tipo_operacion tipo_operacion_enum NOT NULL,
+    tipoOperacion tipo_operacion_enum NOT NULL,
     fecha TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     FOREIGN KEY (idInventario) REFERENCES Inventario(idInventario),
     FOREIGN KEY (idProducto) REFERENCES Productos(idProducto)
@@ -44,13 +44,13 @@ CREATE TABLE DetalleOperaciones (
 
 -- 5. Tabla Usuarios
 CREATE TABLE Usuarios (
-    Dni INT PRIMARY KEY,
-     idInventario INT NOT NULL,
-    Nombre VARCHAR(100) NOT NULL,
-    Apellido VARCHAR(100) NOT NULL,
-    Email VARCHAR(100) UNIQUE NOT NULL,
-    Telefono INT,
-    Contrasena VARCHAR(20) NOT NULL,
-    Referido VARCHAR(100),
+    dni INT PRIMARY KEY,
+    idInventario INT NOT NULL,
+    nombre VARCHAR(100) NOT NULL,
+    apellido VARCHAR(100) NOT NULL,
+    email VARCHAR(100) UNIQUE NOT NULL,
+    telefono INT,
+    contrasena VARCHAR(20) NOT NULL,
+    referido VARCHAR(100),
    FOREIGN KEY (idInventario) REFERENCES Inventario(idInventario)
 );
