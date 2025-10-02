@@ -31,3 +31,7 @@ Ademas de los incisos anteriores se tomaran en cuenta los siguientes puntos:
 ✔️ Los formularios reactivos deben presentar mensajes de error al validar los campos. 
 
 ✔️ Verificar que los servicios funcionen correctamente con la API designada.
+
+✔️ Los módulos deben estar cargados en la aplicación Django.
+
+✔️ Los modulos y rutas creados deben ser probados con Postman o alguna otra herramienta similar.
