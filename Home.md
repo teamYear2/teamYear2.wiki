@@ -74,6 +74,10 @@ En la segunda fase del proyecto, trabajaremos en la implementación de nuevas te
 
 - Typescript: Lenguaje de programación que nos permitirá crear una pagina interactiva.
 
+- Django: es un framework de aplicaciones web de código abierto y gratuito, escrito en el lenguaje de programación Python.
+
+- PostgreSQL: sistema de gestión de bases de datos relacionales (RDBMS) de código abierto y de clase empresarial.
+
 ## 🚧 Estado del Proyecto
 En desarrollo.
 
