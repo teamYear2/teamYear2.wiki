@@ -7,8 +7,15 @@ https://lucid.app/lucidchart/47e0e6d8-e65a-4a41-a68c-0145ef605546/edit?viewport_
 Link a los diagramas en Lucidchart Panel de administrador y referido:
 https://lucid.app/lucidchart/981a4f09-4a0b-40da-9fb8-656f40b7ce5b/edit?beaconFlowId=41528C415E828BC2&invitationId=inv_b37decaf-8afa-4162-b988-29b65534e7d1&page=0_0#
 
+# Evidencia 6: Arquitectura y Modelado del Software
 
-## Ejemplo: caso de uso de Registro
+### Ejemplo: caso de uso de Registro
 <img width="721" height="454" alt="image" src="https://github.com/user-attachments/assets/f5b4c6cb-6c90-4a95-8f5d-d2f619b43cfb" />
 
 El usuario accede a la aplicación ingresando por Botón "Registro", debe llenar el formulario con sus datos, la aplicación valida en base de datos que los mismos seas correctos y que no exista previamente ese usuario, en caso de ser correctos se acepta y se redirige a "Inicio de sesión".
+
+### Diseño Base de datos (Usuarios - Inventario)
+<img width="251" height="237" alt="image" src="https://github.com/user-attachments/assets/042ce43d-b72f-44b7-af9c-d1c345a68e31" />
+
+
+
