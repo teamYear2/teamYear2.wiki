@@ -18,4 +18,11 @@ El usuario accede a la aplicación ingresando por Botón "Registro", debe llenar
 <img width="251" height="237" alt="image" src="https://github.com/user-attachments/assets/042ce43d-b72f-44b7-af9c-d1c345a68e31" />
 
 
+En relación al caso de uso explicado, una vez que el usuario envía el formulario con datos validos desde la aplicación Angular (Frontend), el Backend se encarga de revisar que el correo del usuario no exista en Base de Datos (Tabla Usuarios), además debe verificar si el usuario indicó si es "Referido" o no:
 
+   a) En el caso de no serlo se genera el usuario y se crea un inventario para el mismo (Tabla Inventario);
+
+   b) En el caso de indicar que es Referido, debió añadir el campo de correo del usuario administrador, en ese caso el Backend valida que exista ese    correo y en ese caso asigna el mismo inventario para el usuario referido que se esta registrando.
+
+De esta forma el usuario completa su registro en la aplicación recibiendo un mensaje de éxito y siendo redirigido al Inicio de sesión.
+El usuario "Referido" es un colaborador del usuario "Administrador" teniendo limitaciones de operaciones dentro de la aplicación.
