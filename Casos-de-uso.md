@@ -27,7 +27,7 @@ En relación al caso de uso explicado, una vez que el usuario envía el formular
 De esta forma el usuario completa su registro en la aplicación recibiendo un mensaje de éxito y siendo redirigido al Inicio de sesión.
 El usuario "Referido" es un colaborador del usuario "Administrador" teniendo limitaciones de operaciones dentro de la aplicación.
 
-## Principio SOLID
+### Principio SOLID
 
 **Principio Seleccionado: Single Responsibility (Responsabilidad Única)**
 Se identificó la aplicación del principio de responsabilidad única en el archivo categoria.service.ts, ubicado en: Frontend/src/app/services/categoria.service.ts
