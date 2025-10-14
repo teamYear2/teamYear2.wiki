@@ -26,3 +26,21 @@ En relación al caso de uso explicado, una vez que el usuario envía el formular
 
 De esta forma el usuario completa su registro en la aplicación recibiendo un mensaje de éxito y siendo redirigido al Inicio de sesión.
 El usuario "Referido" es un colaborador del usuario "Administrador" teniendo limitaciones de operaciones dentro de la aplicación.
+
+## Principio SOLID
+
+**Principio Seleccionado: Single Responsibility (Responsabilidad Única)**
+Se identificó la aplicación del principio de responsabilidad única en el archivo categoria.service.ts, ubicado en: Frontend/src/app/services/categoria.service.ts
+
+
+**Fundamentación**
+El principio de Responsabilidad Única establece que una clase debe tener una única razón para cambiar, es decir, una única responsabilidad. En este caso, CategoriaService cumple con este principio porque:
+
+* Su única función es interactuar con la API para gestionar datos de categorías.
+* No contiene lógica de presentación, validación ni operaciones de otras entidades.
+* Está desacoplado de otros servicios como productos o usuarios, lo que evita dependencias innecesarias.
+
+**Beneficios para el Sistema**
+* Mantenibilidad: Si se modifica la estructura de las categorías o la URL de la API, solo se actualiza este servicio.
+* Escalabilidad: Se pueden agregar nuevos servicios para otras entidades sin afectar el de categorías.
+* Testeo: Es fácil simular peticiones HTTP y verificar el comportamiento del servicio en pruebas unitarias.
