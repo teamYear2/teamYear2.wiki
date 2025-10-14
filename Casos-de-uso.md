@@ -1,4 +1,4 @@
-## Diagramas de casos de uso:
+# Diagramas de casos de uso:
 
 Link a los diagramas en Lucidchart de Inicio de Sesión y Registro:
 https://lucid.app/lucidchart/47e0e6d8-e65a-4a41-a68c-0145ef605546/edit?viewport_loc=-466%2C-544%2C2776%2C1367%2C0_0&invitationId=inv_06c747ed-58b9-46b0-8c8f-2e7fe434a192
@@ -6,3 +6,9 @@ https://lucid.app/lucidchart/47e0e6d8-e65a-4a41-a68c-0145ef605546/edit?viewport_
 
 Link a los diagramas en Lucidchart Panel de administrador y referido:
 https://lucid.app/lucidchart/981a4f09-4a0b-40da-9fb8-656f40b7ce5b/edit?beaconFlowId=41528C415E828BC2&invitationId=inv_b37decaf-8afa-4162-b988-29b65534e7d1&page=0_0#
+
+
+## Ejemplo: caso de uso de Registro:
+<img width="721" height="454" alt="image" src="https://github.com/user-attachments/assets/f5b4c6cb-6c90-4a95-8f5d-d2f619b43cfb" />
+
+El usuario accede a la aplicación ingresa por Botón "Registro", debe llenar el formulario con sus datos y la aplicación valida en base de datos que este correctos esos datos y que no exista previamente ese usuario, en caso de ser correctos se acepta y se redirge a "Inicio de sesión".
