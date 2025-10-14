@@ -9,6 +9,6 @@ https://lucid.app/lucidchart/981a4f09-4a0b-40da-9fb8-656f40b7ce5b/edit?beaconFlo
 
 
 ## Ejemplo: caso de uso de Registro
-<img width="721" height="454" alt="image" src="https://github.com/user-attachments/assets/f5b4c6cb-6c90-4a95-8f5d-d2f619b43cfb" />
+* <img width="721" height="454" alt="image" src="https://github.com/user-attachments/assets/f5b4c6cb-6c90-4a95-8f5d-d2f619b43cfb" />
 
 El usuario accede a la aplicación ingresa por Botón "Registro", debe llenar el formulario con sus datos y la aplicación valida en base de datos que este correctos esos datos y que no exista previamente ese usuario, en caso de ser correctos se acepta y se redirige a "Inicio de sesión".
