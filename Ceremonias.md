@@ -138,19 +138,21 @@ En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actua
 
 **2 Daily:**
 
-* Dia 1: 01/10/25 estuvimos presentes: Emilio, Carolina, Ignacio y Christian. Se plantearon dudas sobre las correcciones a realizar sobre el Sprint 4.
+* Día 1: 01/10/25 estuvimos presentes: Emilio, Carolina, Ignacio y Christian. Se plantearon dudas sobre las correcciones a realizar sobre el Sprint 4.
 
-* Dia 2: 02/10/25 estuvimos presentes: Emilio, Ignacio y Carolina. No hubo imprevistos en la reunión.
+* Día 2: 02/10/25 estuvimos presentes: Emilio, Ignacio y Carolina. No hubo imprevistos en la reunión.
 
-* Dia 3: 
+* Día 3: 06/10/2025 estuvimos presentes: Emilio, Carolina, Ignacio y Christian. Se plantean dudas respecto a la división de "issues" del sprint.
 
-* Dia 4: 
+* Día 4: 07/10/2025 estuvimos presentes: Carolina, Emilio, Ignacio y Christian. No hubo imprevistos en la reunión.
 
-* Dia 5: 
+* Día 5: 09/10/2025 estuvimos presentes: Carolina, Emilio, Ignacio y Christian. Planteamos dudas respecto a Django Backend.
 
-* Dia 6: 
+* Día 6: 13/10/2025 estuvimos presentes: Carolina, Emilio, Ignacio y Christian. No hubo imprevistos en la reunión.
 
-**4 Retrospective:**
+* Día 7: estuvimos presentes: Carolina, Emilio, Ignacio y Christian. Chek list de entrega final.
+
+**5 Retrospective:**
 
 🔗 Link a la retrospectiva: 
 
